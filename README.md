@@ -1,4 +1,4 @@
-# Laravel for Rust Starter Kit (Inertia & React)
+# Laravel Rust Starter Kit (Inertia & React)
 
 <p align="center">
     <a href="https://github.com/adnnco/laravel-rust-starter-kit-react/actions/workflows/ci.yml"><img src="https://github.com/adnnco/laravel-rust-starter-kit-react/actions/workflows/ci.yml/badge.svg?branch=main" alt="Build Status"></a>
@@ -7,7 +7,7 @@
     <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License"></a>
 </p>
 
-**Laravel for Rust Starter Kit (Inertia & React)** is a type-safe [Laravel for Rust](https://laravel.com/rust/docs) skeleton with authentication and account settings already built. It pairs a Rust backend with [Inertia](https://laravel.com/rust/docs/inertia), React 19, TypeScript, Tailwind CSS, and [shadcn/ui](https://ui.shadcn.com).
+**Laravel Rust Starter Kit (Inertia & React)** is a type-safe [Laravel Rust](https://laravel.com/rust/docs) skeleton with authentication and account settings already built. It pairs a Rust backend with [Inertia](https://laravel.com/rust/docs/inertia), React 19, TypeScript, Tailwind CSS, and [shadcn/ui](https://ui.shadcn.com).
 
 ## Getting Started
 
@@ -114,8 +114,8 @@ The URLs in `resources/js/routes/` are written by hand. When you change a URL in
 
 ## Contributing
 
-Report bugs and suggest features in this repository's [issues](https://github.com/adnnco/laravel-rust-starter-kit-react/issues). For problems with the framework itself, use the [Laravel for Rust issues](https://github.com/laravel/rust/issues).
+Report bugs and suggest features in this repository's [issues](https://github.com/adnnco/laravel-rust-starter-kit-react/issues).
 
 ## License
 
-**Laravel for Rust Starter Kit (Inertia & React)** is open-sourced software licensed under the **[MIT license](https://opensource.org/licenses/MIT)**.
+**Laravel Rust Starter Kit (Inertia & React)** is open-sourced software licensed under the **[MIT license](https://opensource.org/licenses/MIT)**.
