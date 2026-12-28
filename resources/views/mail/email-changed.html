@@ -1,0 +1,7 @@
+{% extends "laravel::mail.message" %}
+
+{% block content %}
+    <h1>{{ __("Your email address was changed") }}</h1>
+    <p>{{ __("Hi :name, the email address for your :app account was changed, and this address can no longer be used to log in.", name=name, app=app_name) }}</p>
+    <p>{{ __("If you didn't make this change, contact support right away.") }}</p>
+{% endblock %}
